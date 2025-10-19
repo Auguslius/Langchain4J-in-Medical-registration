@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="d9c94aff-34de-4933-be38-51e0628e0064" name="更改" comment="">
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/lyxtest/langchainforjava/Entity/Appointment.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/lyxtest/langchainforjava/LangchainforJavaApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/lyxtest/langchainforjava/assistant/ChatAssistant.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/lyxtest/langchainforjava/bean/ChatForm.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/lyxtest/langchainforjava/bean/ChatMessages.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/lyxtest/langchainforjava/bean/ContentRetrieverConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/lyxtest/langchainforjava/config/DataSourceConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/lyxtest/langchainforjava/config/MemoryChatAssistantConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/lyxtest/langchainforjava/config/MongoConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/lyxtest/langchainforjava/config/SeparateChatAssistantConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/lyxtest/langchainforjava/mapper/AppointmentMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/lyxtest/langchainforjava/service/AppointmentService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/lyxtest/langchainforjava/service/Impl/AppointmentServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/lyxtest/langchainforjava/store/MongoChatMemoryStore.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/lyxtest/langchainforjava/tools/AppointmentTools.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/prompt.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/templates/mapper/appointment.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/lyxtest/langchainforjava/AppointmentServiceTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/lyxtest/langchainforjava/DocumentSplitter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/lyxtest/langchainforjava/FileloaderTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/lyxtest/langchainforjava/LLMTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/lyxtest/langchainforjava/MongoCurdTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/lyxtest/langchainforjava/RAGTest.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHome" value="使用 Maven 包装器" />
+        <option name="userSettingsFile" value="D:\Maven\apache-maven-3.6.3\conf\settings.xml" />
+      </MavenGeneralSettings>
+    </option>
+    <option name="importingSettings">
+      <MavenImportingSettings>
+        <option name="jdkForImporter" value="graalvm-jdk-21" />
+        <option name="workspaceImportForciblyTurnedOn" value="true" />
+      </MavenImportingSettings>
+    </option>
+  </component>
+  <component name="MavenRunner">
+    <option name="jreName" value="graalvm-jdk-21" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="2yfsIfhReDxwMCRZQGN2c2oNTiu" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_ADD_EXTERNAL_FILES&quot;: &quot;true&quot;,
+    &quot;JUnit.AppointmentServiceTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.DocumentSplitter.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.LLMTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.LangchainforJavaApplicationTests.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MongoCurdTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MongoCurdTest.testFind.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MongoTemplateTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MongoTemplateTest.testInsertAndFind.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.RAGTest.testReadDocumentAndStore.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.fileloaderTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.test.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.langchainforJava [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.langchainforJava [compile].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.langchainforJava [org.apache.maven.plugins:maven-clean-plugin:3.4.1:clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.langchainforJava [org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile].executor&quot;: &quot;Run&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;Spring Boot.LangchainforJavaApplication.executor&quot;: &quot;Run&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;项目&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15722656&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;mysql&quot;
+    ]
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CreateClassDialog.RecentsKey">
+      <recent name="org.lyxtest.langchainforjava" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\lenovo\Desktop\langchainforJava\src\test\java\org\lyxtest\langchainforjava" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Spring Boot.LangchainforJavaApplication">
+    <configuration name="AppointmentServiceTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="langchainforJava" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.lyxtest.langchainforjava.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.lyxtest.langchainforjava" />
+      <option name="MAIN_CLASS_NAME" value="org.lyxtest.langchainforjava.AppointmentServiceTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="DocumentSplitter" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="langchainforJava" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.lyxtest.langchainforjava.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.lyxtest.langchainforjava" />
+      <option name="MAIN_CLASS_NAME" value="org.lyxtest.langchainforjava.DocumentSplitter" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="RAGTest.testReadDocumentAndStore" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="langchainforJava" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.lyxtest.langchainforjava.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.lyxtest.langchainforjava" />
+      <option name="MAIN_CLASS_NAME" value="org.lyxtest.langchainforjava.RAGTest" />
+      <option name="METHOD_NAME" value="testReadDocumentAndStore" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="fileloaderTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="langchainforJava" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.lyxtest.langchainforjava.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.lyxtest.langchainforjava" />
+      <option name="MAIN_CLASS_NAME" value="org.lyxtest.langchainforjava.fileloaderTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="test" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="langchainforJava" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.lyxtest.langchainforjava.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.lyxtest.langchainforjava" />
+      <option name="MAIN_CLASS_NAME" value="org.lyxtest.langchainforjava.test" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="LangchainforJavaApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="langchainforJava" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="org.lyxtest.langchainforjava.LangchainforJavaApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.DocumentSplitter" />
+        <item itemvalue="JUnit.RAGTest.testReadDocumentAndStore" />
+        <item itemvalue="JUnit.fileloaderTest" />
+        <item itemvalue="JUnit.AppointmentServiceTest" />
+        <item itemvalue="JUnit.test" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="应用程序级" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="d9c94aff-34de-4933-be38-51e0628e0064" name="更改" comment="" />
+      <created>1750236884595</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1750236884595</updated>
+      <workItem from="1750236886173" duration="3918000" />
+      <workItem from="1750241269549" duration="2930000" />
+      <workItem from="1750399777488" duration="1200000" />
+      <workItem from="1750401472310" duration="1342000" />
+      <workItem from="1750405797325" duration="4565000" />
+      <workItem from="1750679301348" duration="112000" />
+      <workItem from="1750679436157" duration="2431000" />
+      <workItem from="1750682546960" duration="2146000" />
+      <workItem from="1750685458046" duration="200000" />
+      <workItem from="1750686031974" duration="346000" />
+      <workItem from="1750686644018" duration="1419000" />
+      <workItem from="1750688270782" duration="6348000" />
+      <workItem from="1750696254493" duration="5710000" />
+      <workItem from="1750826671893" duration="4296000" />
+      <workItem from="1750831694745" duration="2276000" />
+      <workItem from="1750919101998" duration="9529000" />
+      <workItem from="1750930284588" duration="59000" />
+      <workItem from="1750930531717" duration="3516000" />
+      <workItem from="1760868906083" duration="198000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
+  </component>
+</project>
